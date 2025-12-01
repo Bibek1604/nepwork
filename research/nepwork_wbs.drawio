@@ -1,0 +1,152 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="10" value="Nepwork Freelancing Platform" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="440" y="40" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B00" value="Project Initiation" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="100" y="170" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="200" edge="1" parent="1" source="10" target="B00" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B01" value="Project initiation" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="100" y="250" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B02" value="Define project scope and objectives" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="100" y="330" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B03" value="Identify stakeholders" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="100" y="410" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B04" value="Prepare proposal and approvals" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="100" y="490" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="201" edge="1" parent="1" source="B00" target="B01" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="202" edge="1" parent="1" source="B01" target="B02" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="203" edge="1" parent="1" source="B02" target="B03" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="204" edge="1" parent="1" source="B03" target="B04" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B10" value="System Design" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="170" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="205" edge="1" parent="1" source="10" target="B10" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B11" value="System design" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="250" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B12" value="Architecture design (MERN)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="330" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B13" value="Database schema &amp; ER diagram" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="410" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B14" value="UI/UX wireframes &amp; mockups" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="490" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B15" value="System design documentation" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="570" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="206" edge="1" parent="1" source="B10" target="B11" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="207" edge="1" parent="1" source="B11" target="B12" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="208" edge="1" parent="1" source="B12" target="B13" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="209" edge="1" parent="1" source="B13" target="B14" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="210" edge="1" parent="1" source="B14" target="B15" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B20" value="Development" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="170" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="211" edge="1" parent="1" source="10" target="B20" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B21" value="Development" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="250" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B22" value="Frontend development (React.js + TailwindCSS)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="330" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B23" value="Backend development (Node.js + Express.js + Mongoose)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="410" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B24" value="Payment, real-time &amp; database setup (eSewa, Socket.io, MongoDB Atlas)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="490" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B25" value="Integration of components" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="570" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="212" edge="1" parent="1" source="B20" target="B21" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="213" edge="1" parent="1" source="B21" target="B22" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="214" edge="1" parent="1" source="B22" target="B23" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="215" edge="1" parent="1" source="B23" target="B24" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="216" edge="1" parent="1" source="B24" target="B25" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B30" value="Testing &amp; QA" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="170" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="217" edge="1" parent="1" source="10" target="B30" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="B31" value="Testing and QA" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="250" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B32" value="Unit testing" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="330" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B33" value="Integration testing" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="410" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B34" value="System testing" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="490" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="B35" value="User acceptance testing (UAT)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="570" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="218" edge="1" parent="1" source="B30" target="B31" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="219" edge="1" parent="1" source="B31" target="B32" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="220" edge="1" parent="1" source="B32" target="B33" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="221" edge="1" parent="1" source="B33" target="B34" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="222" edge="1" parent="1" source="B34" target="B35" style="endArrow=block;html=1;rounded=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

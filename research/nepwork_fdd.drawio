@@ -1,0 +1,289 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0" version="29.1.0">
+  <diagram name="Page-1" id="0">
+    <mxGraphModel dx="2084" dy="1290" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#000000)" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Nepwork Freelancing Platform" vertex="1">
+          <mxGeometry height="60" width="260" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="200" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User Authentication &amp; KYC Verification" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="201" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User Registration &amp; Login (Client/Freelancer/Admin)" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="202" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Email OTP Verification" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="203" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="KYC Document Upload (Citizenship/Passport/ID)" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="204" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Admin KYC Review &amp; Approval" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="205" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Device Tracking &amp; Session Security (JWT Rotation)" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="300" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Job Posting &amp; Proposal Management" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="301" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Create Job (title, skills, rate, attachments)" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="302" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Browse Jobs &amp; Search Filters" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="303" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Submit Proposals (hourly rate + cover letter)" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="304" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Client Review &amp; Proposal Acceptance" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="305" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Auto-Contract Generation" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="400" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Contract &amp; Work Tracking" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="401" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Contract Activation" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="402" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Hour Logging (Manual Timer)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="403" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Work Status Flow (Not Started → Working → Submitted → Review → Completed)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="404" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Auto Payment Calculation (Hours × Rate)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="405" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Work Log Audit (Admin Monitoring)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="500" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Real-Time Communication" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="501" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Live Chat (Socket.io)" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="502" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="File Sharing (Cloudinary/AWS S3)" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="503" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Message Encryption" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="504" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Admin Chat Access for Disputes" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="600" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Payment &amp; eSewa Integration" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="601" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Client → Escrow Deposit via eSewa" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="602" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Commission Deduction" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="603" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Freelancer Payout (Instant Withdrawal)" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="604" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Transaction Logs &amp; Receipts" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="605" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Refunds &amp; Dispute Resolution" vertex="1">
+          <mxGeometry height="60" width="220" x="60" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="700" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Notifications &amp; Alerts" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="701" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Web Notifications" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="702" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Email Notifications" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="703" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Payment Alerts" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="704" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Contract Status Updates" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="705" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Security Alerts (Suspicious Login)" vertex="1">
+          <mxGeometry height="60" width="220" x="360" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="800" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Analytics &amp; Dashboards" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="801" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Client Dashboard (jobs, spending, contracts)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="802" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Freelancer Dashboard (earnings, proposals, success metrics)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="803" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Admin Dashboard (platform statistics)" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="804" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Reports &amp; Trend Visualizations" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="900" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Administration &amp; Security" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="901" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User Management (verify/block users)" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="902" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Role-Based Access Control" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="903" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Audit Logs &amp; Monitoring" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="904" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Data Encryption &amp; Privacy Control" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="905" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Backups &amp; Disaster Recovery" vertex="1">
+          <mxGeometry height="60" width="220" x="960" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="100" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="300">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="102" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="400">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="103" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="500">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="104" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="600">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="105" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="700">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="106" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="800">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="107" edge="1" parent="1" source="10" style="endArrow=block;html=1;rounded=0;" target="900">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="108" edge="1" parent="1" source="200" style="endArrow=block;html=1;rounded=0;" target="201">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="109" edge="1" parent="1" source="201" style="endArrow=block;html=1;rounded=0;" target="202">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="110" edge="1" parent="1" source="202" style="endArrow=block;html=1;rounded=0;" target="203">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="111" edge="1" parent="1" source="203" style="endArrow=block;html=1;rounded=0;" target="204">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="112" edge="1" parent="1" source="204" style="endArrow=block;html=1;rounded=0;" target="205">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="113" edge="1" parent="1" source="300" style="endArrow=block;html=1;rounded=0;" target="301">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="114" edge="1" parent="1" source="301" style="endArrow=block;html=1;rounded=0;" target="302">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="115" edge="1" parent="1" source="302" style="endArrow=block;html=1;rounded=0;" target="303">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="116" edge="1" parent="1" source="303" style="endArrow=block;html=1;rounded=0;" target="304">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="117" edge="1" parent="1" source="304" style="endArrow=block;html=1;rounded=0;" target="305">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="118" edge="1" parent="1" source="400" style="endArrow=block;html=1;rounded=0;" target="401">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="119" edge="1" parent="1" source="401" style="endArrow=block;html=1;rounded=0;" target="402">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="120" edge="1" parent="1" source="402" style="endArrow=block;html=1;rounded=0;" target="403">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="121" edge="1" parent="1" source="403" style="endArrow=block;html=1;rounded=0;" target="404">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="122" edge="1" parent="1" source="404" style="endArrow=block;html=1;rounded=0;" target="405">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="123" edge="1" parent="1" source="500" style="endArrow=block;html=1;rounded=0;" target="501">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="124" edge="1" parent="1" source="501" style="endArrow=block;html=1;rounded=0;" target="502">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="125" edge="1" parent="1" source="502" style="endArrow=block;html=1;rounded=0;" target="503">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="126" edge="1" parent="1" source="503" style="endArrow=block;html=1;rounded=0;" target="504">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="127" edge="1" parent="1" source="600" style="endArrow=block;html=1;rounded=0;" target="601">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="128" edge="1" parent="1" source="601" style="endArrow=block;html=1;rounded=0;" target="602">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="129" edge="1" parent="1" source="602" style="endArrow=block;html=1;rounded=0;" target="603">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="130" edge="1" parent="1" source="603" style="endArrow=block;html=1;rounded=0;" target="604">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="131" edge="1" parent="1" source="604" style="endArrow=block;html=1;rounded=0;" target="605">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="132" edge="1" parent="1" source="700" style="endArrow=block;html=1;rounded=0;" target="701">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="133" edge="1" parent="1" source="701" style="endArrow=block;html=1;rounded=0;" target="702">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="134" edge="1" parent="1" source="702" style="endArrow=block;html=1;rounded=0;" target="703">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="135" edge="1" parent="1" source="703" style="endArrow=block;html=1;rounded=0;" target="704">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="136" edge="1" parent="1" source="704" style="endArrow=block;html=1;rounded=0;" target="705">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="137" edge="1" parent="1" source="800" style="endArrow=block;html=1;rounded=0;" target="801">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="138" edge="1" parent="1" source="801" style="endArrow=block;html=1;rounded=0;" target="802">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="139" edge="1" parent="1" source="802" style="endArrow=block;html=1;rounded=0;" target="803">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="140" edge="1" parent="1" source="803" style="endArrow=block;html=1;rounded=0;" target="804">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="141" edge="1" parent="1" source="900" style="endArrow=block;html=1;rounded=0;" target="901">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="142" edge="1" parent="1" source="901" style="endArrow=block;html=1;rounded=0;" target="902">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="143" edge="1" parent="1" source="902" style="endArrow=block;html=1;rounded=0;" target="903">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="144" edge="1" parent="1" source="903" style="endArrow=block;html=1;rounded=0;" target="904">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="145" edge="1" parent="1" source="904" style="endArrow=block;html=1;rounded=0;" target="905">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
